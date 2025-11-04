@@ -1,0 +1,28 @@
+.topbar-appBar {
+  height: 60;
+  justify-content: "center";
+}
+
+/* Responsive styles for TopBar */
+@media (max-width: 600px) {
+  .topbar-appBar .MuiToolbar-root {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  
+  .topbar-appBar .MuiTypography-h6 {
+    font-size: 0.875rem;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .topbar-appBar .MuiTypography-subtitle1 {
+    font-size: 0.75rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 150px;
+  }
+}

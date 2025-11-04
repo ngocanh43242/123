@@ -1,0 +1,18 @@
+/* Responsive styles for UserList */
+@media (max-width: 600px) {
+  .user-list-container {
+    padding: 8px;
+  }
+  
+  .user-list-container .MuiTypography-body1 {
+    font-size: 0.875rem;
+    margin-bottom: 8px;
+  }
+  
+  .user-list-container .MuiListItem-root {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+

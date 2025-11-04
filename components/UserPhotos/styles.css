@@ -1,0 +1,25 @@
+/* Responsive styles for UserPhotos */
+@media (max-width: 600px) {
+  .user-photos-container {
+    padding: 8px;
+  }
+  
+  .user-photos-container .MuiTypography-h5 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  
+  .user-photos-container .MuiCard-root {
+    margin-top: 8px !important;
+  }
+  
+  .user-photos-container .MuiCardMedia-root {
+    height: auto !important;
+    max-height: 300px;
+    object-fit: contain;
+  }
+}
+
+
